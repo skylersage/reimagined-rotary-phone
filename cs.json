@@ -1,0 +1,512 @@
+[
+  {
+    "question": "Which signatures include details such as an image of our physical signature, location, date, and official seal?",
+    "options": ["Approval Signatures", "Certified Signatures", "Visible Digital Signature", "Invisible Digital Signature"],
+    "answer": "Approval Signatures"
+  },
+  {
+    "question": "Which of the following is the type of software that has self-replicating software that causes damage to files and system?",
+    "options": ["Viruses", "Trojan horses", "Bots", "Worms"],
+    "answer": "Worms"
+  },
+  {
+    "question": "MCAfee is an example of",
+    "options": ["Photo Editing Software", "Quick Heal", "Virus", "Antivirus"],
+    "answer": "Antivirus"
+  },
+  {
+    "question": "Identify the deployment model among the following:",
+    "options": ["Private", "Public", "Hybrid", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "To protect a computer from virus, you should install --- in your computer.",
+    "options": ["Backup wizard", "Disk cleanup", "Antivirus", "Disk defragmenter"],
+    "answer": "Antivirus"
+  },
+  {
+    "question": "VIRUS stands for",
+    "options": ["Very Intelligent Result Until Source", "Very Interchanged Resource Under Search", "Vital Information Resource Under Siege", "Viral Important Record User Searched"],
+    "answer": "Vital Information Resource Under Siege"
+  },
+  {
+    "question": "Which of the following is not an antivirus software?",
+    "options": ["AVG", "Avast", "Code Red", "MCAfee"],
+    "answer": "Code Red"
+  },
+  {
+    "question": "Software designed to disrupt computer operation, gather sensitive information, or gain unauthorized access to computer systems",
+    "options": ["Malware", "Moleculawar", "Malisoft", "Malairasoft"],
+    "answer": "Malware"
+  },
+  {
+    "question": "Which of the following is/are threats for electronic payment systems?",
+    "options": ["Computer worms", "Computer virus", "Trojan horse", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Firewalls are used to protect against ---",
+    "options": ["Data driven attacks", "Fire attacks", "Virus attacks", "Unauthorized access"],
+    "answer": "Fire attacks"
+  },
+  {
+    "question": "--- software are programs that are installed onto your computer and can scan and remove known viruses which you may have contracted.",
+    "options": ["Firmware", "Adware", "Keylogger", "Antivirus"],
+    "answer": "Antivirus"
+  },
+  {
+    "question": "Which of the following describes programs that can run independently travel from system to system and disrupt computer communication?",
+    "options": ["Viruses", "Trojans", "Droppers", "Worm"],
+    "answer": "Worm"
+  },
+  {
+    "question": "A --- is a computer program that can replicate itself and spread from one computer to another.",
+    "options": ["Antivirus", "PenDrive", "Mouse", "Computer Virus"],
+    "answer": "Computer Virus"
+  },
+  {
+    "question": "Are attempts by individuals to obtain confidential information from you to falsifying their identity.",
+    "options": ["Computer viruses", "Phishing scams", "Phishing trips", "Spyware scams"],
+    "answer": "Phishing scams"
+  },
+  {
+    "question": "--- are often delivered to a PC through an email attachment and are often designed to do harm.",
+    "options": ["Spam", "Email", "Portals", "Virus"],
+    "answer": "Virus"
+  },
+  {
+    "question": "The altering of data so that it is not usable unless the changes are undone is",
+    "options": ["ergonomics", "compression", "biometrics", "encryption"],
+    "answer": "encryption"
+  },
+  {
+    "question": "When a logic bomb is activated by a time related event, it is known as ---",
+    "options": ["virus", "trojan horse", "time related bomb sequence", "time bomb"],
+    "answer": "time bomb"
+  },
+  {
+    "question": "A --- is a computer program that can invade computer and perform a variety of functions ranging from annoying (e.g. popping up messages as a joke) to dangerous (e.g. deleting files or destroying your hard disk).",
+    "options": ["Ms Word", "Ms Access", "Antivirus", "Computer Virus"],
+    "answer": "Computer Virus"
+  },
+  {
+    "question": "Which of the following virus overtake computer system, when it boots and destroy information?",
+    "options": ["Stealth virus", "Trojan", "Boot infectors", "System infectors"],
+    "answer": "Stealth virus"
+  },
+  {
+    "question": "To protect yourself from computer hacker, you should turn on a",
+    "options": ["Firewall", "Script", "Antivirus", "VLC"],
+    "answer": "Firewall"
+  },
+  {
+    "question": "DES stands for",
+    "options": ["Data Encryption Standard", "Data Encryption Subscription", "Data Encryption Solutions", "Data Encryption Slots"],
+    "answer": "Data Encryption Standard"
+  },
+  {
+    "question": "In Cryptography, original message, before being transformed, is called",
+    "options": ["Simple Text", "Plain Text", "Empty Text", "Filled Text"],
+    "answer": "Plain Text"
+  },
+  {
+    "question": "Data Encryption Standard (DES), was designed by",
+    "options": ["Intel", "IBM", "HP", "Sony"],
+    "answer": "IBM"
+  },
+  {
+    "question": "Why would a hacker use a proxy server?",
+    "options": ["To create a stronger connection with the target.", "To create a ghost server on the network.", "To obtain a remote access connection.", "To hide malicious activity on the network."],
+    "answer": "To hide malicious activity on the network."
+  },
+  {
+    "question": "Which of the following statements best describes a white-hat hacker?",
+    "options": ["Security professional", "Former black hat", "Former grey hat", "Malicious hacker"],
+    "answer": "Security professional"
+  },
+  {
+    "question": "What type of ethical hack tests access to the physical infrastructure?",
+    "options": ["Internal network", "Remote network", "External network", "Physical access"],
+    "answer": "Physical access"
+  },
+  {
+    "question": "A digital signature is a mathematical technique which validates?",
+    "options": ["Authenticity", "Integrity", "Non repudiation", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "......is a process which verifies the identify of a user who wants to access the system",
+    "options": ["Authentication", "Non-repudiation", "Integrity", "None of the above"],
+    "answer": "Authentication"
+  },
+  {
+    "question": "......ensures that the message is real, accurate and safeguards from unauthorized user modification during the transmission.",
+    "options": ["Authentication", "Non-repudiation", "Integrity", "None of the above"],
+    "answer": "Integrity"
+  },
+  {
+    "question": "How many algorithms digital signature consists of?",
+    "options": ["2", "3", "4", "5"],
+    "answer": "3"
+  },
+  {
+    "question": "A digital signature consists of which of the following algorithm?",
+    "options": ["Key Generation algorithm", "Signing algorithm &", "Signature verifying algorithm", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "......produces a signature for the document.",
+    "options": ["Key generation algorithm", "Signature verifying algorithm", "Signing algorithm", "Authentication"],
+    "answer": "Signing algorithm"
+  },
+  {
+    "question": "Which signature include details such as an image of our physical signature, location, date and official seal?",
+    "options": ["Approval Signatures", "Certified Signatures", "Visible digital signature", "Invisible Digital Signature"],
+    "answer": "Approval Signatures"
+  },
+  {
+    "question": "Which signature contains the name of the document signer and the certificate issuer?",
+    "options": ["Approval Signatures", "Certified Signatures", "Visible Digital Signature", "Invisible Digital Signature"],
+    "answer": "Certified Signatures"
+  },
+  {
+    "question": "Verification of a login name and password is known as:",
+    "options": ["Configuration", "Accessibility", "Logging in", "Authentication"],
+    "answer": "Authentication"
+  },
+  {
+    "question": "HTML is used to create......",
+    "options": ["High level program", "Machine language program", "Web page", "Web server"],
+    "answer": "Web page"
+  },
+  {
+    "question": "Which of the following is an example of email client software?",
+    "options": ["Safari", "Google", "Outlook", "None of the above"],
+    "answer": "Outlook"
+  },
+  {
+    "question": "An Internet terminology, IP means......",
+    "options": ["Internet Provider", "Internet Protocol", "Internet Procedure", "Internet Processor"],
+    "answer": "Internet Protocol"
+  },
+  {
+    "question": "Internet uses......",
+    "options": ["Circuit switching", "Packet switching", "Message switching", "Telephone Switching"],
+    "answer": "Packet switching"
+  },
+  {
+    "question": "......are hardware and software combinations that connect devices running different native protocols.",
+    "options": ["Ports", "Gateways", "Modem", "Protocols"],
+    "answer": "Gateways"
+  },
+  {
+    "question": "Which is the default port number of SMTP?",
+    "options": ["52", "25", "80", "21"],
+    "answer": "25"
+  },
+  {
+    "question": "The process of sending data from a local computer to a remote computer is called.",
+    "options": ["Downloading", "Upgrading", "Uploading", "Emailing"],
+    "answer": "Uploading"
+  },
+  {
+    "question": "The shortcut key to print the current web page is:",
+    "options": ["CTRL+F2", "F2", "F5", "F12"],
+    "answer": "F5"
+  },
+  {
+    "question": "Which part of URL is called top level domain?",
+    "options": ["WWW", "https", ".com", "None of the above"],
+    "answer": ".com"
+  },
+  {
+    "question": "In an email address, the symbol that is used to separate the user name and the domain name is:",
+    "options": ["@", "*", "#", "&"],
+    "answer": "@"
+  },
+  {
+    "question": "Default port number of Telnet is...",
+    "options": ["27", "25", "23", "21"],
+    "answer": "23"
+  },
+  {
+    "question": "Full form of HTML is:",
+    "options": ["Hyper Text Markup Language", "Hyper Text Manipulation Language", "Hyper Text Managing Links", "Hyper Text Message Link"],
+    "answer": "Hyper Text Markup Language"
+  },
+  {
+    "question": "Which of the following is a correct format of email address?",
+    "options": ["name@psc@info", "name@psc.info", "www.nameofebsite.com", "Name.psc.com"],
+    "answer": "name@psc.info"
+  },
+  {
+    "question": "Which one of the following is not a search engine?",
+    "options": ["Bing", "Google", "Yahoo", "Windows"],
+    "answer": "Windows"
+  },
+  {
+    "question": "Internet explorer falls under:",
+    "options": ["Operating System", "Compiler", "Browser", "IP Address"],
+    "answer": "Browser"
+  },
+  {
+    "question": "A virus that is written in a macro language and embedded inside software applications like word processors and spreadsheet applications is called as......",
+    "options": ["Macro virus", "Browser Hijacker", "Web Scripting Virus", "Memory Resident Virus"],
+    "answer": "Macro virus"
+  },
+  {
+    "question": "Which malware attack spread across 150 countries and compromised over 200k computers within just one day?",
+    "options": ["I love you", "Wanna Cry", "Root Kit", "Beast"],
+    "answer": "Wanna Cry"
+  },
+  {
+    "question": "Which of the following is not an antivirus?",
+    "options": ["Panda", "Norton", "Symantec", "Zango"],
+    "answer": "Zango"
+  },
+  {
+    "question": "......is the part of malware such as worms or viruses which performs the malicious action; deleting data, sending spam or encrypting data.",
+    "options": ["Denial of service", "Exploits", "Scams", "Payload"],
+    "answer": "Payload"
+  },
+  {
+    "question": "The attack that focuses on capturing small packets from network transmitted by other computer and reading the data content in search of any type of information is......",
+    "options": ["Phishing", "Eavesdropping", "Scams", "Exploits"],
+    "answer": "Eavesdropping"
+  },
+  {
+    "question": "What is the name of software which when get downloaded on computer scans your hard drive for personal information and your internet browsing habits?",
+    "options": ["Backdoors", "Key-logger", "Malware", "Spyware"],
+    "answer": "Spyware"
+  },
+  {
+    "question": "Which of the following is the type of software that has self-replicating software that causes damage to files and system?",
+    "options": ["Viruses", "Trojan Horses", "Bots", "Worms"],
+    "answer": "Worms"
+  },
+  {
+    "question": "What is the name of first computer virus?",
+    "options": ["The famous", "HARLIE", "PARAM", "Creeper"],
+    "answer": "Creeper"
+  },
+  {
+    "question": "Delayed payload of some viruses is also called....",
+    "options": ["Time", "Bomb", "Antivirus", "None of the above"],
+    "answer": "Bomb"
+  },
+  {
+    "question": "What is “Trend Micro”?",
+    "options": ["It is anti-virus software", "It is just a program", "It is virus program", "None of the above"],
+    "answer": "It is anti-virus software"
+  },
+  {
+    "question": "......means to prove/verify the identity of the entity that tries to access the system's resources.",
+    "options": ["Entity authentication", "Message authentication", "Password authentication", "All of the above"],
+    "answer": "Entity authentication"
+  },
+  {
+    "question": "Which of the following is/are threat(s) for electronic payment system?",
+    "options": ["Trojan Horse", "Computer Virus", "Computer worms", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which of the following describes programs that can run independently travel system to system and disrupt computer communication?",
+    "options": ["Trojans", "Viruses", "Worm", "Droppers"],
+    "answer": "Worm"
+  },
+  {
+    "question": "Biometric authentication works on the basis of...",
+    "options": ["Human characteristics", "Passwords", "Smart cards", "Pin"],
+    "answer": "Human characteristics"
+  },
+  {
+    "question": "Hacking refers to......",
+    "options": ["Data access without permission", "Data updating without permission", "Data deletion without permission", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "The viruses that change their appearance to avoid detection are called......",
+    "options": ["MBR viruses", "DBR viruses", "Parasitic Viruses", "Polymorphic Viruses"],
+    "answer": "Polymorphic Viruses"
+  },
+  {
+    "question": "Which of the following actions is performed by an antivirus software on a virus infected file?",
+    "options": ["Repairs the infected file", "Deletes the infected file", "Quarantines the infected file", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "...... viruses infect executable program files:",
+    "options": ["File Infector Viruses", "Macro Viruses", "Multi Partite Viruses", "None of the above"],
+    "answer": "File Infector Viruses"
+  },
+  {
+    "question": "Which of the following is known as Malicious software?",
+    "options": ["Illegal ware", "Bad ware", "Malware", "Viruses"],
+    "answer": "Malware"
+  },
+  {
+    "question": "Who wrote the first computer worm program?",
+    "options": ["BoB Thomas", "Marcus Hess", "Ray Tomlinson", "Clifford Stoll"],
+    "answer": "Ray Tomlinson"
+  },
+  {
+    "question": "WPA2 is used for security in?",
+    "options": ["Ethernet", "Bluetooth", "Wi-Fi", "LAN"],
+    "answer": "Wi-Fi"
+  },
+  {
+    "question": "......is the protection of network system, including hardware, software and data from cyber-attacks.",
+    "options": ["Computer security", "Network security", "Internet security", "Cyber security"],
+    "answer": "Cyber security"
+  },
+  {
+    "question": "Which one of the following is the type of Malware?",
+    "options": ["Phishing", "Spyware", "Worms", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "......is a program designed to gain access to computer system, normally for the benefit of some third party, without user's permission.",
+    "options": ["Hardware", "Freeware", "Malware", "Shareware"],
+    "answer": "Malware"
+  },
+  {
+    "question": "Malware includes which one of the following?",
+    "options": ["Phishing", "Spyware", "Viruses", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Rabbit Virus is also known as......",
+    "options": ["A fork Bomb", "Wabbit", "Both (a) and (b)", "None of the above"],
+    "answer": "Both (a) and (b)"
+  },
+  {
+    "question": "Which one of the following creates an infinite loop that repeatedly creates processes that consumes lots of CPU cycles and operating system resources?",
+    "options": ["Macro Virus", "WORM", "Rabbit Virus", "CMOS Virus"],
+    "answer": "Rabbit Virus"
+  },
+  {
+    "question": "Which one of the following are the symptoms of computer virus?",
+    "options": ["Slow computer performance", "Unknown Program", "Hard drive issue", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "A/n......is a malicious executable code attached to another executable file.",
+    "options": ["Strange message", "Virus", "Affected Applications", "None of the above"],
+    "answer": "Virus"
+  },
+  {
+    "question": "A......is a malicious program that uses a trigger to activate the malicious code.",
+    "options": ["Ransomware", "Logic Bomb", "Backdoors", "Keyloggers"],
+    "answer": "Logic Bomb"
+  },
+  {
+    "question": "......grasps a computer system or the data it contains until the victim makes a payment.",
+    "options": ["Ransomware", "Logic Bomb", "Backdoors", "Keyloggers"],
+    "answer": "Ransomware"
+  },
+  {
+    "question": "A......refers to any method by which an authorized and unauthorized user are able to get around normal security measures and gain high level user access on a computer system, network, or software applications.",
+    "options": ["Ransomware", "Logic Bomb", "Backdoors", "Keyloggers"],
+    "answer": "Backdoors"
+  },
+  {
+    "question": "......records everything the user types on his/her computer system to obtain passwords and the sensitive information and send them to the source of the key logging program.",
+    "options": ["Ransomware", "Logic Bomb", "Backdoors", "Key loggers"],
+    "answer": "Key loggers"
+  },
+  {
+    "question": "......virus alters the boot sector program stored in the hard disk or any other storage device such as floppy disks:",
+    "options": ["Ransomware", "Logic Bomb", "Boot Virus/Boot Sector", "Key loggers"],
+    "answer": "Boot Virus/Boot Sector"
+  },
+  {
+    "question": "Which one of the following is the type of social engineering attack which often used to steal user data, including login credentials and credit card numbers. It occurs when an attacker, masquerading as a trusted entity, dupes a victim into opening an email, instant message, or text message.",
+    "options": ["Ransomware", "Logic Bomb", "Phishing", "Key loggers"],
+    "answer": "Phishing"
+  },
+  {
+    "question": "Which one of the following is/are the types of DDoS attacks?",
+    "options": ["Application layer attacks", "Protocol attacks", "Volumetric attacks", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which one of the following is/are the types of DDoS mitigation techniques?",
+    "options": ["Blackhole routing", "Rate Limiting", "Blacklisting/White listing", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "A Distributed Denial of Service (DDoS) attack attempts to make an online service or a website unavailable by overloading it with vast floods of internet traffic generated from multiple sources. Exploited machines can include computers and other networked resources such as IoT devices.",
+    "options": ["Identity and Access Control", "Distributed Denial of Service (DDoS)", "Man, in the middle attacks.", "Code and SQL injection attacks."],
+    "answer": "Distributed Denial of Service (DDoS)"
+  },
+   {
+    "question": "In the ......the attacker sends HTTP GET and POST requests to a targeted web server in a large volume that the server cannot handle and leads to denial of additional connections from legitimate clients.",
+    "options": ["Amplification attack", "UDP Attack", "ICMP Flood", "HTTP Flood"],
+    "answer": "HTTP Flood"
+  },
+  {
+    "question": "Application layer attacks includes......",
+    "options": ["Slow Loris", "Zero-day DDoS", "DDoS attack", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "A ......is network security device that monitors and filters incoming and outgoing network traffic based on an organization's previously established security policies.",
+    "options": ["Firewall", "Simple wall", "Security wall", "None of the above"],
+    "answer": "Firewall"
+  },
+  {
+    "question": "Which one of the following acts as a barrier between internal private networks and external sources (such as the public Internet).",
+    "options": ["Share Wall", "Software Wall", "Hardware Wall", "Firewall"],
+    "answer": "Firewall"
+  },
+  {
+    "question": "A special type of network security device or a software program that monitors and filters incoming and outgoing network traffic based on a defined set of security rules.",
+    "options": ["Share Wall", "Software Wall", "Hardware Wall", "Firewall"],
+    "answer": "Firewall"
+  },
+  {
+    "question": "Which one of the following is/are the types of Firewall?",
+    "options": ["Packet filtering firewalls", "Circuit level gateways", "Stateful inspection firewalls", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Network layer firewall works as ......",
+    "options": ["Frame filter", "Packet filter", "Content filter", "Virus filter"],
+    "answer": "Packet filter"
+  },
+  {
+    "question": "A firewall is installed at the point where the secure internal network and untrusted external network meet which is also known as ______.",
+    "options": ["Chock point", "Meeting point", "Firewall point", "Secure point"],
+    "answer": "Chock point"
+  },
+  {
+    "question": "Which of the following is / are the types of firewall?",
+    "options": ["Packet Filtering Firewall", "Dual Homed Gateway Firewall", "Screen Host Firewall", "Dual Host Firewall"],
+    "answer": "Packet Filtering Firewall"
+  },
+  {
+    "question": "A proxy firewall filters at ______.",
+    "options": ["Physical layer", "Data link layer", "Network layer", "Application layer"],
+    "answer": "Application layer"
+  },
+  {
+    "question": "Identify the term which denotes that only authorized users are capable of accessing the information.",
+    "options": ["Confidentiality", "Availability", "Integrity", "Non-repudiation"],
+    "answer": "Availability"
+  },
+  {
+    "question": "State whether True or False: Data encryption is primarily used to ensure confidentiality.",
+    "options": ["True", "False", "Cannot be interpreted", "None of the above"],
+    "answer": "True"
+  },
+  {
+    "question": "Identify the Debian-based OS which has 2 virtual machines and focuses on preserving users' data.",
+    "options": ["Ubuntu", "Fedora", "Whonix", "Kubuntu"],
+    "answer": "Whonix"
+  },
+  {
+    "question": "Identify the oldest phone hacking technique used by hackers to make free calls.",
+    "options": ["Spamming", "Phreaking", "Cracking", "Phishing"],
+    "answer": "Phreaking"
+  }
+]

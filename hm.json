@@ -1,0 +1,453 @@
+[
+  {
+    "question": "Which of the following would be a logical first step in troubleshooting a PC?",
+    "options": ["Check the computer CMOS", "Define the circumstances of the problem", "Call the vendor", "Define what applications are being used"],
+    "answer": "Define the circumstances of the problem"
+  },
+  {
+    "question": "Which would you do first when troubleshooting a faulty monitor?",
+    "options": ["Check its connections to the computer and power source", "Use a meter to check the CRT and internal circuitry for continuity", "Power down the monitor, then turn it on again to see if that corrects the problem", "Power down the computer, then turn it on again to see if that corrects the problem"],
+    "answer": "Check its connections to the computer and power source"
+  },
+  {
+    "question": "Which would you do first when troubleshooting a faulty monitor?",
+    "options": ["Check its connections to the computer and power source", "Use a meter to check the CRT and internal circuitry for continuity", "Power down the monitor, then turn it on again to see if that corrects the problem", "Power down the computer, then turn it on again to see if that corrects the problem"],
+    "answer": "Check its connections to the computer and power source"
+  },
+  {
+    "question": "You have a PC with no video* which of the following is LEAST likely to be causing the problem?",
+    "options": ["defective RAM (bank zero)", "defective microprocessor", "crashed hard drive", "loose video card"],
+    "answer": "crashed hard drive"
+  },
+  {
+    "question": "When connecting a ribbon cable to a connector, how do you know which direction to plug it in?",
+    "options": ["The red line in the cable goes to the highest pin number", "The colored line in the cable goes to pin #1", "It does not matter", "The blue or red line in the cable goes away from the power connector"],
+    "answer": "The colored line in the cable goes to pin #1"
+  },
+  {
+    "question": "What is the first step in diagnosing a completely dead computer at the client site that was working the day before?",
+    "options": ["Test the power supply", "replace the CMOS battery", "check the AC outlet", "reseat the hard drive controller cable"],
+    "answer": "check the AC outlet"
+  },
+  {
+    "question": "You see the message \"invalid media device\" after installing a new hard drive. What do you do next?",
+    "options": ["Format", "Fdisk", "Partition", "Add the OS"],
+    "answer": "Format"
+  },
+  {
+    "question": "A workstation has just been installed on an Ethernet LAN, but cannot communicate with the network. What should you check first?",
+    "options": ["reinstall the network protocols", "reinstall the network interface card driver", "verify the IP configuration on the workstation", "verify the link status on the computer's network card"],
+    "answer": "verify the link status on the computer's network card"
+  },
+  {
+    "question": "One of the major components of a PC is the Central Processing Unit (CPU) which can be best described as:",
+    "options": ["The device that sends the monitor signals telling it what to display", "The area that regulates all of the system power usage", "The area where all of the Basic input/output routines are stored", "The area where all of the processing takes place"],
+    "answer": "The area where all of the processing takes place"
+  },
+  {
+    "question": "IDE cables have how many pins?",
+    "options": ["25", "50", "100", "40"],
+    "answer": "40"
+  },
+  {
+    "question": "An important first step in troubleshooting which component in a laser printer is causing a jam is to:",
+    "options": ["note where in the paper path the paper stops", "check all voltages", "look up error codes", "turn the printer off, then on again"],
+    "answer": "note where in the paper path the paper stops"
+  },
+  {
+    "question": "Which of the following items would require you to comply with EPA disposal guidelines?",
+    "options": ["Keyboard", "System board", "Power supply", "Battery"],
+    "answer": "Battery"
+  },
+  {
+    "question": "What should you replace if the brightness or contrast adjustments were malfunctioning on a laptop?",
+    "options": ["fuse", "led display", "adjustment switch", "led display cable"],
+    "answer": "led display"
+  },
+  {
+    "question": "On a leased line installation, a known good external modem shows no carrier detect light. Where is the problem most likely to be?",
+    "options": ["In the modem", "In the phone line", "In the computer", "In the DTC equipment"],
+    "answer": "In the phone line"
+  },
+  {
+    "question": "The monitor power LED is 'on' but the monitor screen is completely dark. The least likely cause of the problem is:",
+    "options": ["Defect in the computers video circuitry", "Disconnected video cable", "Defective monitor", "System RAM problem"],
+    "answer": "System RAM problem"
+  },
+  {
+    "question": "What is your first action when windows reports that your hard drive is developing bad sectors?",
+    "options": ["replace the hard drive", "run secclean from dos", "run defrag on the hard drive", "run scandisk with the \"thorough\" option"],
+    "answer": "run scandisk with the \"thorough\" option"
+  },
+  {
+    "question": "Which controller would support an external CD-ROM drive?",
+    "options": ["ESDI", "ARLL", "MFM", "SCSI"],
+    "answer": "SCSI"
+  },
+  {
+    "question": "What are the most likely conditions for ESD?",
+    "options": ["Hot and dry", "Hot and wet", "Cold and dry", "Cold and wet"],
+    "answer": "Hot and wet"
+  },
+  {
+    "question": "How many DMA channels are there in an AT class PC?",
+    "options": ["3", "4", "7", "8"],
+    "answer": "7"
+  },
+  {
+    "question": "Every video card must have?",
+    "options": ["CMOS", "RAM", "CPU", "All of the above"],
+    "answer": "RAM"
+  },
+  {
+    "question": "Which best describes a fragmented hard drive:",
+    "options": ["The platters are bad", "Data files are corrupted", "Clusters of data are damaged", "Files are not stored in consecutive clusters"],
+    "answer": "Files are not stored in consecutive clusters"
+  },
+  {
+    "question": "Place where large amounts of data are stored outside central processing unit is called",
+    "options": ["backing store", "peripherals", "control unit", "AL unit"],
+    "answer": "backing store"
+  },
+  {
+    "question": "Devices that are under control of computer and are directly connected to it are said to be",
+    "options": ["off-line devices", "on-line devices", "IN gate device", "IF gate device"],
+    "answer": "on-line devices"
+  },
+  {
+    "question": "Devices that are not connected to computers central processing unit are classified as",
+    "options": ["IN gate device", "IF gate device", "off-line devices", "on-line devices"],
+    "answer": "off-line devices"
+  },
+  {
+    "question": "A silicon piece with a circuit on it is called",
+    "options": ["chip", "circuit", "logical gate", "circuit network"],
+    "answer": "chip"
+  },
+  {
+    "question": "The digital multi meter is set for DC, Ohm and 20k. You will read ______ while measuring a good 2 amp fuse.",
+    "options": ["0.00", "0.02", "0.20", "2.00"],
+    "answer": "0.00"
+  },
+  {
+    "question": "An anti-static strap uses a small ______ to make sure you do not become the least path of resistance to the ground?",
+    "options": ["capacitor", "diode", "transistor", "resistor"],
+    "answer": "resistor"
+  },
+  {
+    "question": "For a Macintosh to print successfully, the System Folder must contain:",
+    "options": ["File sharing software", "A printer enabler", "The apple Garamond font set", "A printer driver"],
+    "answer": "A printer driver"
+  },
+  {
+    "question": "Which device uses a DMA channel?",
+    "options": ["Modem", "Network Card", "Sound Card", "All of the above"],
+    "answer": "Sound Card"
+  },
+  {
+    "question": "When is the risk for electrostatic discharge the greatest?",
+    "options": ["Day time", "High humidity", "Low humidity", "Night time"],
+    "answer": "Low humidity"
+  },
+  {
+    "question": "What's the best way to prevent damaging your PC with static electricity?",
+    "options": ["place your PC on a rubber mat", "wear leather soled shoes", "periodically touch a safe ground point on the PC to discharge yourself", "wear an ESD wrist strap"],
+    "answer": "wear an ESD wrist strap"
+  },
+  {
+    "question": "Which is NOT typically a Field Replaceable Unit?",
+    "options": ["System ROM", "Power supply", "System chassis", "Video controller"],
+    "answer": "System chassis"
+  },
+  {
+    "question": "You suspect a virus has entered your computer. What will not be affected by the virus?",
+    "options": ["CMOS", "Boot sector", "Floppy disks", "Program files"],
+    "answer": "CMOS"
+  },
+  {
+    "question": "A brownout is defined as:",
+    "options": ["a slightly elevated voltage lasting from seconds to minutes or more", "a slightly decreased voltage lasting from seconds to minutes or more", "complete power out lasting a few minutes", "alternating power out, power on lasting a few minutes"],
+    "answer": "a slightly decreased voltage lasting from seconds to minutes or more"
+  },
+  {
+    "question": "Which component stores an electrical charge?",
+    "options": ["diode", "rectifier", "capacitor", "resistor"],
+    "answer": "capacitor"
+  },
+  {
+    "question": "You should never put floppy drives, hard drives, or even VCR tapes or cassette tapes on top of speakers (or near any other source of magnetism) because of:",
+    "options": ["RFI", "EMI", "EXE", "FYI"],
+    "answer": "EMI"
+  },
+  {
+    "question": "Which is the easiest component to environmentally recycle?",
+    "options": ["Motherboards", "CMOS batteries", "Toner cartridges", "Cathode ray tubes"],
+    "answer": "Toner cartridges"
+  },
+  {
+    "question": "The output voltages of a PC power supply are in the form of ______ current.",
+    "options": ["AC", "DC", "amperage", "resistive"],
+    "answer": "DC"
+  },
+  {
+    "question": "What should he used to extinguish a computer fire?",
+    "options": ["fire hose", "class a extinguisher", "class c extinguisher", "silver foam water"],
+    "answer": "class c extinguisher"
+  },
+  {
+    "question": "You run a super wing-ding diagnostic program on your PC, and it reports that your hard drive, microprocessor, RAM, and video card have seen better days. To resolve this problem you should:",
+    "options": ["replace each part one at a time, rerunning the diagnostic before replacing the next part", "check to see if you have a software problem", "replace everything at once and rerun the diagnostic", "get another copy of the diagnostic program"],
+    "answer": "check to see if you have a software problem"
+  },
+  {
+    "question": "ESD damage can be caused by:",
+    "options": ["Placing an IC in a non-conductive plastic bag", "Placing an IC on a grounded mat", "Repeated sags in current supplied from outlets", "Touching metal on the chassis"],
+    "answer": "Placing an IC in a non-conductive plastic bag"
+  },
+  {
+    "question": "How can you totally protect a PC from damage during an electrical storm?",
+    "options": ["Disconnect the AC power cable", "Disconnect all external cables and power cords", "Use a surge protector", "Turn off the AC power"],
+    "answer": "Disconnect the AC power cable"
+  },
+  {
+    "question": "What resistance in ohms should be displayed when testing a speaker in a computer?",
+    "options": ["0 Ohms", "16 Ohms", "-200 Ohms", "Unlimited Ohms"],
+    "answer": "16 Ohms"
+  },
+  {
+    "question": "To prevent the computer from overheating you should?",
+    "options": ["Remove the slot cover from the back", "Keep the computer cover closed", "Remove the CPU fan", "All of the above"],
+    "answer": "Keep the computer cover closed"
+  },
+  {
+    "question": "You're on your PC at midnight and an electric storm pops up. What's the best way to protect your PC?",
+    "options": ["you don't worry; you have a lightning rod on your house", "you don't worry; you've got a surge protector on your PC", "you don't worry; you've got a surge protector on your PC and phone line to your modem", "unplug the PC and remove phone line from the modem"],
+    "answer": "unplug the PC and remove phone line from the modem"
+  },
+  {
+    "question": "Which technology is used in the processor of a computer to simulate a single processor into two virtual processors to the operating system?",
+    "options": ["Hyper threading technology", "Multi core technology", "Simulation technology", "Multi-threading technology"],
+    "answer": "Hyper threading technology"
+  },
+  {
+    "question": "Which of the following is not a hardware?",
+    "options": ["Printer", "Network card", "Internet browser", "Monitor"],
+    "answer": "Internet browser"
+  },
+  {
+    "question": "Which one of the following is not the same as the other three?",
+    "options": ["MAC address", "Hardware address", "Physical address", "IP address"],
+    "answer": "IP address"
+  },
+  {
+    "question": "If one Gigabyte is equal to \\( 2^{30} \\) Bytes of data storage, then \\( 1024 \\) Terabytes is equal to ...... Bits of data storage.",
+    "options": ["\\( 2^{50} \\)", "\\( 2^{53} \\)", "\\( 2^{40} \\)", "\\( 2^{56} \\)"],
+    "answer": "\\( 2^{53} \\)"
+  },
+  {
+    "question": "Which of the following is not a computer hardware?",
+    "options": ["Mouse", "Monitor", "Antivirus", "Printer"],
+    "answer": "Antivirus"
+  },
+  {
+    "question": "The hardware device commonly referred to as the 'brain' of the Computer is the......",
+    "options": ["RAM chip", "data input", "CPU", "secondary storage"],
+    "answer": "CPU"
+  },
+  {
+    "question": "Which of the following is the appropriate definition of a computer?",
+    "options": ["Computer is a machine that can process information.", "Computer is an electronic device that can store, retrieve and process both qualitative and quantitative data quickly and accurately.", "Computer is an electronic device that can store, retrieve and quickly process only quantitative data.", "Computer is a machine that can store, retrieve and process quickly and accurately only qualitative information."],
+    "answer": "Computer is an electronic device that can store, retrieve and process both qualitative and quantitative data quickly and accurately."
+  },
+  {
+    "question": "Power protection device that includes a battery and provides a few minutes of power.",
+    "options": ["surge suppressor", "line conditioner", "generator", "UPS"],
+    "answer": "UPS"
+  },
+  {
+    "question": "Devices that make up a computer system that you can see or touch.",
+    "options": ["menu", "print", "software", "hardware"],
+    "answer": "hardware"
+  },
+  {
+    "question": "The main component of a desktop PC is the ...... Which houses the computer's critical parts.",
+    "options": ["system case", "memory", "keyboard", "processor"],
+    "answer": "system case"
+  },
+  {
+    "question": "The term used to define all input and output devices in a computer system is......",
+    "options": ["Monitor", "Software", "Shared resources", "Hardware"],
+    "answer": "Hardware"
+  },
+  {
+    "question": "The expression DSL stands for......",
+    "options": ["Digital Subscriber Line", "Digital Signature Line", "Digital Sending Line", "Digital Subscriber Loop"],
+    "answer": "Digital Subscriber Line"
+  },
+  {
+    "question": "If a user needs Information instantly available to the CPU, it should be stored......",
+    "options": ["on a CD", "in secondary storage", "on removable media", "on network drive"],
+    "answer": "in secondary storage"
+  },
+  {
+    "question": "Which one of the following is not a network device?",
+    "options": ["Router", "Switch", "Hub", "CPU"],
+    "answer": "CPU"
+  },
+  {
+    "question": "Date and Time are available on the desktop at ......",
+    "options": ["Keyboard", "Recycle Bin", "My Computer", "Task bar"],
+    "answer": "Task bar"
+  },
+  {
+    "question": "Printed information, called ______, exists physically and is a more permanent form of output than that presented on a-display device.",
+    "options": ["soft copy", "carbon copy", "hard copy", "desk copy"],
+    "answer": "hard copy"
+  },
+  {
+    "question": "Which is the part of the computer system that one can physically touch?",
+    "options": ["data", "operating systems", "hardware", "software"],
+    "answer": "hardware"
+  },
+  {
+    "question": "The efficiency for turning 115,000-volt power into 208-volt power, which servers can use is,",
+    "options": ["80%", "82%", "84%", "89%"],
+    "answer": "89%"
+  },
+  {
+    "question": "One of the feature keys for achieving the PUE of 1.23, was putting measurement devices such as,",
+    "options": ["Voltage divider", "Current divider", "Current transformers", "Voltage transformers"],
+    "answer": "Current transformers"
+  },
+  {
+    "question": "The no of uplink ports that are being used per rack-switch can varies from a minimum of",
+    "options": ["2", "3", "4", "6"],
+    "answer": "2"
+  },
+  {
+    "question": "In Google terminology, the Array is also called as",
+    "options": ["Grid", "Stack", "Clusters", "Queue"],
+    "answer": "Clusters"
+  },
+  {
+    "question": "A 1000 MB data transfer between the disks within the server, takes the time of",
+    "options": ["2 seconds", "5 seconds", "8 seconds", "10 seconds"],
+    "answer": "5 seconds"
+  },
+  {
+    "question": "In the case of dual-port, rack switches operating at oversubscription rate of",
+    "options": ["(1:2)", "(20:1)", "(3:4)", "(10:2)"],
+    "answer": "(20:1)"
+  },
+  {
+    "question": "Containers also reduce the distance of the air-circulation-loop, which reduces",
+    "options": ["Voltage", "Current", "Energy", "Power"],
+    "answer": "Energy"
+  },
+  {
+    "question": "The power-utilization effectiveness median is",
+    "options": ["1.69", "1.54", "1.23", "1.42"],
+    "answer": "1.69"
+  },
+  {
+    "question": "The leaving bandwidth of the rack is 6 to 24 times smaller",
+    "options": ["48/8 to 48/4", "38/8 to 48/2", "48/4 to 48/2", "48/8 to 48/2"],
+    "answer": "48/8 to 48/2"
+  },
+  {
+    "question": "To the server 90% of accesses are local, 9% are being outside the server but in the rack, and 1% are being outside the rack will be having average memory latency of",
+    "options": ["12.09 microseconds", "12.09 nanoseconds", "11.09 microseconds", "11.09 nanoseconds"],
+    "answer": "12.09 microseconds"
+  },
+  {
+    "question": "Network interface card (NIC) in the baseline design is",
+    "options": ["1", "2", "3", "4"],
+    "answer": "4"
+  },
+  {
+    "question": "Every pair of racks, including one rack-switch and the other holds",
+    "options": ["40 2U", "80 U", "80 2U", "40 U"],
+    "answer": "80 2U"
+  },
+  {
+    "question": "Every server containing 16 GBytes of memory along a 100-nanosecond access-time and the transfers at",
+    "options": ["20 Bytes/sec", "20 GBytes/sec", "20 MBytes/sec", "20 TBytes/sec"],
+    "answer": "20 GBytes/sec"
+  },
+  {
+    "question": "Operating the servers at very higher temperature, means that air has to be chilled to",
+    "options": ["51", "61", "71", "81"],
+    "answer": "81"
+  },
+  {
+    "question": "The ratio of bandwidth leaving rack, is known as",
+    "options": ["Oversubscription", "Flow chart", "K-Map", "Sequential consistency"],
+    "answer": "Oversubscription"
+  },
+  {
+    "question": "Warm water flowing over a large surface within the tower, for transfer of heat to the outside air through evaporation, the technique is known as",
+    "options": ["Sharding", "Airside economization", "Outside economization", "Both a and b"],
+    "answer": "Airside economization"
+  },
+  {
+    "question": "Within a WSC most of the applications fit on a single-array. Those which need more than single array use",
+    "options": ["Sharding", "Partitioning", "Weak scaling", "Both A and B"],
+    "answer": "Both A and B"
+  },
+  {
+    "question": "Increased time for next clicking (ms) for 200 server-delay (ms) is",
+    "options": ["200", "500", "800", "900"],
+    "answer": "500"
+  },
+    {
+    "question": "Increasing time for next clicking (ms) for 200 server-delay (ms) is",
+    "options": ["200", "500", "800", "900"],
+    "answer": "900"
+  },
+  {
+    "question": "In networking infrastructure, which can be scaled to 100,000 ports or 1 petabit/sec of",
+    "options": ["Sharding", "Power data unit", "Power distribution unit", "Bisection bandwidth"],
+    "answer": "Bisection bandwidth"
+  },
+  {
+    "question": "A 7-foot (213.36-cm) rack offers",
+    "options": ["48 G", "47 G", "48 U", "47 U"],
+    "answer": "48 U"
+  },
+  {
+    "question": "Power utility failures having no of events per year of",
+    "options": ["1 or 2", "2 or 3", "3 or 4", "4 or 5"],
+    "answer": "1 or 2"
+  },
+  {
+    "question": "A Google container has ability to handle up to",
+    "options": ["250 kilowatts", "350 kilowatts", "270 kilowatts", "250 megawatts"],
+    "answer": "250 kilowatts"
+  },
+  {
+    "question": "If Google container has ability of handling up to 250 kilowatts, it means it can handle up to",
+    "options": ["1.09 square meters", "0.09 square meters", "0.05 square meters", "0.59 square meters"],
+    "answer": "0.09 square meters"
+  },
+  {
+    "question": "If the 40,000 servers are divided into 3 arrays then arrays will have more than",
+    "options": ["5,000 servers", "10,000 servers", "11,000 servers", "12,000 servers"],
+    "answer": "10,000 servers"
+  },
+  {
+    "question": "A widely used, metric for evaluating the efficiency of the data-center or a WSC, is called",
+    "options": ["Sharding", "Air utilization effectiveness", "Power utilization effectiveness", "Data utilization effectiveness"],
+    "answer": "Power utilization effectiveness"
+  },
+  {
+    "question": "The temperature which matters in the data-centers for keeping them cool, is known as",
+    "options": ["Wet-bulb temperature", "Cooling temperature", "Net temperature", "All above"],
+    "answer": "Wet-bulb temperature"
+  },
+  {
+    "question": "A server at 10% load is having 308 watts power and at 50% load is having 451 watts of power, the saving is",
+    "options": ["2.1", "2.4", "3.4", "5.4"],
+    "answer": "3.4"
+  }
+]
+
